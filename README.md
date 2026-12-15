@@ -72,7 +72,7 @@ About 5% of values are missing in most columns, and the classes are imbalanced (
 git clone https://github.com/iamZaheer01/RiskRadar.git
 cd RiskRadar
 pip install -r requirements.txt
-jupyter notebook credit_wise.ipynb
+jupyter notebook riskradar.ipynb
 ```
 
 ## Tech stack
